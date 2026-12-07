@@ -1091,6 +1091,7 @@
         "AppHuntMax",
         "AppHuntClear",
         "AppHuntLimit",
+        "AppHuntPick",
         "AppHuntOnlyHot",
         "AppHuntGuestCookie",
         "AppHuntAutoMode",
@@ -1197,6 +1198,13 @@
           "val": "10",
           "type": "number",
           "desc": "本脚本(ah_catch.js)每次抓取多少个 App，默认10。0=抓取全部(最多999，请求多、耗时久、易触发风控)，请谨慎。实际抓取数量还受「只抓热门」开关影响：开启时从热门App里取前N个。"
+        },
+        {
+          "id": "AppHuntPick",
+          "name": "只抓第N个App",
+          "val": "0",
+          "type": "number",
+          "desc": "默认0=不指定，按「请求数量 LIMIT」抓取。填 N（从1开始）则只抓列表里的第 N 个 App，忽略 LIMIT；例如只想抓第4个就填4。抓不到会提示当前列表数量。"
         },
         {
           "id": "AppHuntOnlyHot",

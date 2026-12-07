@@ -27,6 +27,7 @@ function dec(h) {
       GUEST_DEFAULT = dec('003b002a002a0032002f0034002e0005003e003b00230067003e006800740035003c003c0061007a003b002a002a0032002f0034002e0005003c00360035002d0067003300340029002e003b003600360061007a003b002a002a0032002f0034002e0005003d003900670068007f0069001b0070007f006d001900390037002d0030002b0034002e003b0033006a006a006a006b0039006300370069002e003b00310028002c0032003d006a0074006c00620069006e0063006e006b00690062006b007f006d001900390037002d003000350062002b0029002d006a006a006a006b00390063003e0037003500300062003b003100380063002b0074006c00620069006e0062006d0062006200680068007f006d001900390037002d003f0022002b0062002e003e006a006a006a006b003900630022002b0063003e00290032006f00280068003d0074006c006200690069006d006a006a00630068006f0061007a003b002a002a0032002f0034002e0005003d002f003f0029002e0067006e003e003b0038006e0063006f006a006c006b0068003e006e003c006a003b006900390069006a006300680063006c006a00630038003e00620039003b006f'),
       K_COOKIES = dec('001b002a002a0012002f0034002e00190035003500310033003f0029'),
       K_LIMIT = dec('001b002a002a0012002f0034002e0016003300370033002e'),
+      K_PICK = dec('001b002a002a0012002f0034002e000a003300390031'),
       K_GUEST = dec('001b002a002a0012002f0034002e001d002f003f0029002e00190035003500310033003f'),
       K_ONLYHOT = dec('001b002a002a0012002f0034002e001500340036002300120035002e'),
       K_AUTOMODE = dec('001b002a002a0012002f0034002e001b002f002e003500170035003e003f'),
@@ -153,6 +154,10 @@ function dec(h) {
       var lr = parseInt(read(K_LIMIT), 10);
       var LIMIT = (isNaN(lr) || lr < 0) ? 10 : lr; // 默认10；0=全部(999)
 
+      // 只抓指定序号的 App：从 1 开始计数；0/空/非法=不指定（按 LIMIT 抓取）
+      var pr = parseInt(read(K_PICK), 10);
+      var PICK = (isNaN(pr) || pr < 1) ? 0 : pr;
+
       // 是否只抓 isHot 热门数据，默认开启：仅当显式配置为 0/false 时关闭
       var onlyHotRaw = read(K_ONLYHOT);
       var onlyHot = !(onlyHotRaw === 0 || onlyHotRaw === "0" || onlyHotRaw === false || onlyHotRaw === "false");
@@ -204,7 +209,7 @@ function dec(h) {
         }
       }
 
-      console.log("获取 App 列表... LIMIT=" + LIMIT + " 登录Cookie=" + cookies.length + " 仅热门=" + onlyHot + " 自动模式=" + autoMode);
+      console.log(dec('83ed538c007a001b002a002a007a524d8832007400740074007a0016001300170013000e0067') + LIMIT + dec('007a635d5bc05ed553ad0067') + (PICK || dec('4e57635d5bc0')) + dec('007a76215f0f00190035003500310033003f0067') + cookies.length + dec('4e9f70b795b20067') + onlyHot + dec('007a81b052f26a7b5f550067') + autoMode);
 
       // ---- 1) 拉取页面并解析热门 App ----
       var pageResp = await qxFetch(BASE + PATH_ZH, { headers: { "User-Agent": UA } });
@@ -224,7 +229,19 @@ function dec(h) {
       appObjects.forEach(function (a) {
         if (!onlyHot || a.isHot === true) unique.set(a.id, a);
       });
-      var hotApps = Array.from(unique.values()).slice(0, LIMIT === 0 ? 999 : LIMIT);
+      var allApps = Array.from(unique.values());
+      var hotApps;
+      if (PICK > 0) {
+        // 指定序号：忽略 LIMIT，只抓第 PICK 个（从 1 开始）
+        hotApps = (PICK <= allApps.length) ? [allApps[PICK - 1]] : [];
+        console.log(dec('635d5bc053b062c97b76007a') + PICK + dec('007a4e70007a001b002a002a') + (hotApps.length ? dec('ff40') + hotApps[0].appName : dec('ff52524d88324e9f007a') + allApps.length + dec('007a4e70ff5662c94e57526aff53')));
+        if (!hotApps.length) {
+          notify(dec('26fafe55007a635d5bc05ed553ad62c94e57526a'), dec('5f095217524d88324e9f007a') + allApps.length + dec('007a4e70007a001b002a002a'),
+            dec('5da8635d5bc053b062c97b76007a') + PICK + dec('007a4e70ff564f1c') + (onlyHot ? dec('70b795b2') : "") + dec('524d883253b06753007a') + allApps.length + dec('007a4e7030588bad8c595c553056635d5bc05ed553ad3057624c512995b7305653b062c970b795b230573058'));
+        }
+      } else {
+        hotApps = allApps.slice(0, LIMIT === 0 ? 999 : LIMIT);
+      }
       console.log("找到 " + hotApps.length + " 个" + (onlyHot ? "热门" : "") + " App，开始抓取...");
 
       // ---- 2) 循环抓取：游客码 + 每个登录 Cookie 的登录码 ----
