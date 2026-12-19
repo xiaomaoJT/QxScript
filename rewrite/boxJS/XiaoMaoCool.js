@@ -34,7 +34,7 @@ https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoC
 ********************************
 
 [mitm]
-hostname = api.coolapk.com,api2.coolapk.com
+hostname = api.coolapk.com,api2.coolapk.com,sdk.e.qq.com,mi.gdt.qq.com,baichuan-sdk.alicdn.com
 
 [rewrite_local]
 
@@ -46,4 +46,8 @@ https:\/\/api[0-9]*\.coolapk\.com\/v6\/main\/indexV8 url script-response-body ht
 https:\/\/api[0-9]*\.coolapk\.com\/v6\/page\/dataList url script-response-body https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/cool.js
 https:\/\/api[0-9]*\.coolapk\.com\/v6\/main\/init url script-response-body https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/cool.js
 https:\/\/api[0-9]*\.coolapk\.com\/v6\/topic\/newTagDetail url script-response-body https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/cool.js
+
+
+https:\/\/(sdk|mi)\.(e|gdt)\.qq\.com\/(launch|ola) url reject
+https:\/\/baichuan-sdk\.alicdn\.com\/.+\/ios\/rule\.htm url reject
  ***************/
