@@ -1,0 +1,20 @@
+name: "XiaoMao 音乐搜索"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "m.baidu.com"
+    - "www.baidu.com"
+    - "www.google.*"
+  script:
+    - name: "XiaoMaoMusicCode_r0"
+      match: '^https?:\/\/(?:[a-zA-Z0-9-]+\.)?google\.[a-zA-Z.]+\/search\?[^&]*q=(md|ml)%23([^&]+)'
+      type: request
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoMusicCode_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/muc.js
+    interval: 86400

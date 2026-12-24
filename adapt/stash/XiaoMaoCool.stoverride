@@ -1,0 +1,22 @@
+name: "XiaoMao 酷安数据爆表+绿标认证+去动态好物+去除头条值得买+去广告+去除开屏广告…"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "api.coolapk.com"
+    - "api2.coolapk.com"
+    - "sdk.e.qq.com"
+    - "mi.gdt.qq.com"
+    - "baichuan-sdk.alicdn.com"
+  script:
+    - name: "XiaoMaoCool_r0"
+      match: 'https:\/\/api[0-9]*\.coolapk\.com\/v6\/topic\/newTagDetail'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoCool_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/cool.js
+    interval: 86400

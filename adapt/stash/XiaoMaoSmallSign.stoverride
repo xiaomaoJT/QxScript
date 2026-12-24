@@ -1,0 +1,26 @@
+name: "XiaoMao 微信小程序小小签到薅金币"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "api-xcx-qunsou.weiyoubot.cn"
+  script:
+    - name: "XiaoMaoSmallSign_r0"
+      match: 'https:\/\/api-xcx-qunsou\.weiyoubot\.cn\/xcx\/checkin\/v3\/vip'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+cron:
+  script:
+    - name: "XiaoMaoSmallSign_c0"
+      cron: '0 0 10 * * *'
+      timeout: 300
+script-providers:
+  "XiaoMaoSmallSign_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/ss.js
+    interval: 86400
+  "XiaoMaoSmallSign_c0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/ss.js
+    interval: 86400

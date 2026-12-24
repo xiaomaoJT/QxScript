@@ -1,0 +1,10 @@
+#!name = XiaoMao 黄油相机vip关注粉丝自定义 + 去信息流 + 去开屏 部分模版解锁需要…
+#!desc = XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author = XiaoMao
+#!homepage = https://xiaomao-qx.pages.dev
+
+[Script]
+http-response https:\/\/api4\.bybutter\.com\/v4\/* script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/bc.js, requires-body=true, timeout=10, tag=XiaoMaoButterCamera
+
+[Mitm]
+hostname = api4.bybutter.com, tcbox.baidu.com, adx-cn.anythinktech.com, bgg.baidu.com

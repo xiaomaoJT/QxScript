@@ -1,0 +1,18 @@
+name: "XiaoMao 恋爱键盘vip"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "keyborad-api.shengmaapp.com"
+  script:
+    - name: "XiaoMaoLianAiJianPan_r0"
+      match: 'https:\/\/keyborad-api\.shengmaapp\.com'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoLianAiJianPan_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/lajp.js
+    interval: 86400

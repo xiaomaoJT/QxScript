@@ -1,0 +1,19 @@
+name: "XiaoMao 小白学习打印 svip 图片捕获"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "api.xbxxhz.com"
+    - "cdn-h.gongfudou.com"
+  script:
+    - name: "XiaoMaoXiaoBaiDaYin_r0"
+      match: 'https:\/\/api\.xbxxhz\.com\/graphql'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoXiaoBaiDaYin_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/xbdy.js
+    interval: 86400

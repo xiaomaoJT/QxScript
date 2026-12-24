@@ -1,0 +1,18 @@
+name: "XiaoMao 小睡眠亮标+净化"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "api.psy-1.com"
+  script:
+    - name: "XiaoMaoXiaoShuiMian_r0"
+      match: 'https:\/\/api\.psy-1\.com\/cosleep'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoXiaoShuiMian_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/xsm.js
+    interval: 86400

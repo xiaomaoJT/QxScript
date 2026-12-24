@@ -1,0 +1,7 @@
+#!name=XiaoMao 兑换码抓取
+#!desc=XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author=XiaoMao
+#!homepage=https://xiaomao-qx.pages.dev
+
+[Script]
+ah_catch_c = type=cron,cronexp="0 0 1 1 *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/ah_catch.js,timeout=300

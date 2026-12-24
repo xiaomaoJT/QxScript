@@ -1,0 +1,10 @@
+#!name=XiaoMao 微博+微博轻享版 国际版 解锁全部会员图标、限时图标 解锁部分个性小尾巴…
+#!desc=XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author=XiaoMao
+#!homepage=https://xiaomao-qx.pages.dev
+
+[Script]
+XiaoMaoWeiBo = type=http-response,pattern=https:\/\/weibointl\.api\.weibo\.cn\/portal\.php,script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/wb.js,requires-body=true,timeout=10,max-size=-1
+
+[MITM]
+hostname = %INSERT% new.vip.weibo.cn, api.weibo.cn, weibointl.api.weibo.cn

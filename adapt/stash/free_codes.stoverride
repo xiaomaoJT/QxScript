@@ -1,0 +1,13 @@
+name: "XiaoMao 免费码速报"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+cron:
+  script:
+    - name: "free_codes_c0"
+      cron: '0 8 * * *'
+      timeout: 300
+script-providers:
+  "free_codes_c0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/free_codes.js
+    interval: 86400

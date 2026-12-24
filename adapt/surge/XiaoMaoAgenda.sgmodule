@@ -1,0 +1,10 @@
+#!name=XiaoMao Agenda会员权限
+#!desc=XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author=XiaoMao
+#!homepage=https://xiaomao-qx.pages.dev
+
+[Script]
+XiaoMaoAgenda = type=http-response,pattern=https:\/\/accounts\.agenda\.com\/users,script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/ag.js,requires-body=true,timeout=10,max-size=-1
+
+[MITM]
+hostname = %INSERT% accounts.agenda.com

@@ -1,0 +1,18 @@
+name: "XiaoMao 每日凯格尔Pro"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "kegelapi.dailystretch.app"
+  script:
+    - name: "XiaoMaoMeiRikaiGeEr_r0"
+      match: 'https:\/\/kegelapi\.dailystretch\.app\/api\/v1'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoMeiRikaiGeEr_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/kge.js
+    interval: 86400

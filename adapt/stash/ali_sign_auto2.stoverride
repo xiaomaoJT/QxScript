@@ -1,0 +1,27 @@
+name: "XiaoMao 阿里云签到"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "auth.alipan.com"
+    - "auth.aliyundrive.com"
+  script:
+    - name: "ali_sign_auto2_r0"
+      match: '^https:\/\/(auth|aliyundrive)\.alipan\.com\/v2\/account\/token'
+      type: request
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+cron:
+  script:
+    - name: "ali_sign_auto2_c0"
+      cron: '0 10 * * *'
+      timeout: 300
+script-providers:
+  "ali_sign_auto2_r0":
+    url: https://raw.githubusercontent.com/zqzess/rule_for_quantumultX/master/js/Mine/aDriveCheckIn/aDriveCheckIn.js
+    interval: 86400
+  "ali_sign_auto2_c0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/ali_sign_auto2.js
+    interval: 86400

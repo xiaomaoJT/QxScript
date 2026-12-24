@@ -1,0 +1,20 @@
+name: "XiaoMao XMind vip 自定义 需登录解锁，失效请重新登录"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "www.xmind.net"
+    - "www.xmind.cn"
+    - "www.xmind.app"
+  script:
+    - name: "XiaoMaoXMind_r0"
+      match: 'https:\/\/www\.xmind(\.net|\.cn|\.app)\/\_res\/profile\/.+\/'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoXMind_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/xm.js
+    interval: 86400

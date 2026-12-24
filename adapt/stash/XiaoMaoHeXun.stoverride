@@ -1,0 +1,19 @@
+name: "XiaoMao 和讯财经 解锁Plus P X会员内容"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "wapi.hexun.com"
+    - "nwapi.hexun.com"
+  script:
+    - name: "XiaoMaoHeXun_r0"
+      match: 'https:\/\/(wapi|nwapi)\.hexun\.com'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoHeXun_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/hxcj.js
+    interval: 86400

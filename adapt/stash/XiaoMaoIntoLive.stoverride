@@ -1,0 +1,18 @@
+name: "XiaoMao intolive 年度会员订阅"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "buy.itunes.apple.com"
+  script:
+    - name: "XiaoMaoIntoLive_r0"
+      match: 'https:\/\/buy\.itunes\.apple\.com\/verifyReceipt'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoIntoLive_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/il.js
+    interval: 86400

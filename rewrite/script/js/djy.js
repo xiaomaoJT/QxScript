@@ -4,7 +4,7 @@
 脚本作者：XiaoMao
 下载地址：https://apps.apple.com/us/app/%E8%B5%A3%E9%84%B1%E5%85%9A%E5%BB%BA%E4%BA%91/id1274326952?l=zh
 更新时间：2022.11.15
-问题反馈：https://t.me/xiaomaoJT
+问题反馈：https://t.me/ListenToMao
 使用声明：⚠️⚠️⚠️此脚本仅供学习与交流，请勿转载与贩卖！⚠️⚠️⚠️
 
 *****************************

@@ -1,0 +1,20 @@
+name: "XiaoMao 堆糖svip、去除部分广告、去除部分推广去开屏广告"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "api.duitang.com"
+    - "www.duitang.com"
+    - "qzs.gdtimg.com"
+  script:
+    - name: "XiaoMaoDuiTang_r0"
+      match: 'https:\/\/www\.duitang\.com\/napi\/vienna\/graphic'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoDuiTang_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/dt.js
+    interval: 86400

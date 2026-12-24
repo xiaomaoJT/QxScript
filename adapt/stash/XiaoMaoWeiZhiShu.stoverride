@@ -1,0 +1,18 @@
+name: "XiaoMao 胃之书 VIP"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "bellybook-app-api.bellybook.cn"
+  script:
+    - name: "XiaoMaoWeiZhiShu_r0"
+      match: 'https:\/\/bellybook-app-api\.bellybook\.cn'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoWeiZhiShu_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/wzs.js
+    interval: 86400

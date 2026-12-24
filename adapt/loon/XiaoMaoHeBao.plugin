@@ -1,0 +1,7 @@
+#!name = XiaoMao 🎁XiaoMao_和包银联红包查询
+#!desc = XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author = XiaoMao
+#!homepage = https://xiaomao-qx.pages.dev
+
+[Script]
+cron 0 0/4 * * * script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoHeBao.js, timeout=300, tag=XiaoMaoHeBao_c0

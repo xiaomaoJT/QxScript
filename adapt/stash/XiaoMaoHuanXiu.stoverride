@@ -1,0 +1,18 @@
+name: "XiaoMao 幻休SVIP+去除部分广告及按钮"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "api.shaolinzen.com"
+  script:
+    - name: "XiaoMaoHuanXiu_r0"
+      match: 'https:\/\/api\.shaolinzen\.com\/system\/v1\/mime'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoHuanXiu_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/hx.js
+    interval: 86400

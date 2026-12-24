@@ -1,0 +1,10 @@
+#!name=XiaoMao 解剖大师模型解锁
+#!desc=XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author=XiaoMao
+#!homepage=https://xiaomao-qx.pages.dev
+
+[Script]
+XiaoMaoAnatomist = type=http-response,pattern=https:\/\/jiepou\.vesal\.cn\/vesal-jiepao-prod,script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/jpds.js,requires-body=true,timeout=10,max-size=-1
+
+[MITM]
+hostname = %INSERT% jiepou.vesal.cn

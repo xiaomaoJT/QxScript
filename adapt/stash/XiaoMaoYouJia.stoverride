@@ -1,0 +1,13 @@
+name: "XiaoMao ⛽️XiaoMao_每日油价"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+cron:
+  script:
+    - name: "XiaoMaoYouJia_c0"
+      cron: '0 0 8 * * *'
+      timeout: 300
+script-providers:
+  "XiaoMaoYouJia_c0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/yj.js
+    interval: 86400

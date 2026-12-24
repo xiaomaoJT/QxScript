@@ -1,0 +1,7 @@
+#!name = XiaoMao 🚇XiaoMao_广州地铁实时信息查询
+#!desc = XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author = XiaoMao
+#!homepage = https://xiaomao-qx.pages.dev
+
+[Script]
+cron 0 9 * * * script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoGuangZhouMetro.js, timeout=300, tag=XiaoMaoGuangZhouMetro_c0

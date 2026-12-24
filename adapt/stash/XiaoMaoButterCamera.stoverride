@@ -1,0 +1,21 @@
+name: "XiaoMao 黄油相机vip关注粉丝自定义 + 去信息流 + 去开屏 部分模版解锁需要…"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "api4.bybutter.com"
+    - "tcbox.baidu.com"
+    - "adx-cn.anythinktech.com"
+    - "bgg.baidu.com"
+  script:
+    - name: "XiaoMaoButterCamera_r0"
+      match: 'https:\/\/api4\.bybutter\.com\/v4\/*'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoButterCamera_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/bc.js
+    interval: 86400

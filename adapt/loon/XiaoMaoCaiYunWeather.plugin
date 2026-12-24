@@ -1,0 +1,11 @@
+#!name = XiaoMao 彩 云 天 气 S v i p + 彩 云 天 气 p r o s v …
+#!desc = XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author = XiaoMao
+#!homepage = https://xiaomao-qx.pages.dev
+
+[Script]
+http-response https:\/\/biz\.cyapi\.cn\/p\/v1\/vip_info script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/cyw_b.js, requires-body=true, timeout=10, tag=XiaoMaoCaiYunWeather
+http-request https:\/\/wrapper\.cyapi\.cn\/v1 script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/cyw_h.js, requires-body=true, timeout=10, tag=XiaoMaoCaiYunWeather
+
+[Mitm]
+hostname = biz.caiyunapp.com, biz.cyapi.cn, cdn-w.caiyunapp.com, ad.cyapi.cn, wrapper.cyapi.cn, starplucker.cyapi.cn, api.caiyunapp.com

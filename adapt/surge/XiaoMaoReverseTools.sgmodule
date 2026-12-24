@@ -1,0 +1,13 @@
+#!name=XiaoMao 逆向分析工具链（4 合 1）
+#!desc=XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author=XiaoMao
+#!homepage=https://xiaomao-qx.pages.dev
+
+[Script]
+XiaoMaoReverseTools = type=http-request,pattern=https?:\/\/,script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/sign_lab.js,requires-body=true,timeout=10,max-size=-1
+XiaoMaoReverseTools_r = type=http-response,pattern=https?:\/\/,script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/resp_inspector.js,requires-body=true,timeout=10,max-size=-1
+XiaoMaoReverseTools_r = type=http-response,pattern=https?:\/\/,script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/ad_block.js,requires-body=true,timeout=10,max-size=-1
+XiaoMaoReverseTools_r = type=http-response,pattern=https?:\/\/,script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/vip_patch.js,requires-body=true,timeout=10,max-size=-1
+
+[MITM]
+hostname = %INSERT% *

@@ -1,0 +1,13 @@
+name: "XiaoMao 每日早报"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+cron:
+  script:
+    - name: "daily_brief_c0"
+      cron: '30 8 * * *'
+      timeout: 300
+script-providers:
+  "daily_brief_c0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/daily_brief.js
+    interval: 86400

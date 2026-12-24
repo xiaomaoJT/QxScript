@@ -1,0 +1,10 @@
+#!name = XiaoMao DailyArt年度赞助人
+#!desc = XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author = XiaoMao
+#!homepage = https://xiaomao-qx.pages.dev
+
+[Script]
+http-response https:\/\/api\.getdailyart\.com\/api\/check-logged script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/da.js, requires-body=true, timeout=10, tag=XiaoMaoDailyArt
+
+[Mitm]
+hostname = api.getdailyart.com

@@ -1,0 +1,19 @@
+name: "XiaoMao 洋葱学园 会员 解锁会员 解锁课程"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "ios-api-v5-0.yangcong345.com"
+    - "7to12.yangcong345.com"
+  script:
+    - name: "XiaoMaoYangCong_r0"
+      match: 'https:\/\/7to12\.yangcong345\.com\/backend\/study-course'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoYangCong_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/yc.js
+    interval: 86400

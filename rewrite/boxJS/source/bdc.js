@@ -234,7 +234,7 @@ if ($response.body) {
     obj.hasOwnProperty("new_guide_data")
       ? (obj.new_guide_data = {
           title: "精神股东",
-          button: { text: "XiaoMao", action_url: "https://t.me/xiaomaoJT" },
+          button: { text: "XiaoMao", action_url: "https://t.me/ListenToMao" },
           sub_card_list: [],
         })
       : "";

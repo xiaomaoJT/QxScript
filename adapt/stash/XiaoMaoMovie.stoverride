@@ -1,0 +1,13 @@
+name: "XiaoMao 🎬XiaoMao_豆瓣电影"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+cron:
+  script:
+    - name: "XiaoMaoMovie_c0"
+      cron: '0 0 12 * * *'
+      timeout: 300
+script-providers:
+  "XiaoMaoMovie_c0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoMovie.js
+    interval: 86400

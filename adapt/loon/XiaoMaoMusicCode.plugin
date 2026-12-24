@@ -1,0 +1,10 @@
+#!name = XiaoMao 音乐搜索
+#!desc = XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author = XiaoMao
+#!homepage = https://xiaomao-qx.pages.dev
+
+[Script]
+http-request ^https?:\/\/(?:[a-zA-Z0-9-]+\.)?google\.[a-zA-Z.]+\/search\?[^&]*q=(md|ml)%23([^&]+) script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/muc.js, requires-body=true, timeout=10, tag=XiaoMaoMusicCode
+
+[Mitm]
+hostname = m.baidu.com, www.baidu.com, www.google.*

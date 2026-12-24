@@ -1,0 +1,7 @@
+#!name = XiaoMao XiaoMao_Apple验证通道
+#!desc = XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author = XiaoMao
+#!homepage = https://xiaomao-qx.pages.dev
+
+[Script]
+cron 0 2 * * * script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoAppleUpdateVerification.js, timeout=300, tag=XiaoMaoAppleUpdateVerification_c0

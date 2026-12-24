@@ -1,0 +1,19 @@
+name: "XiaoMao 糖豆视频 会员解锁 付费视频解锁 会员视频解锁"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "aa.tangdou.com"
+    - "api-h5.tangdou.com"
+  script:
+    - name: "XiaoMaoTangDou_r0"
+      match: 'https:\/\/api-h5\.tangdou\.com'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoTangDou_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/td.js
+    interval: 86400

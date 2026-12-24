@@ -1,0 +1,25 @@
+name: "XiaoMao wpsvip 稻壳会员 超级会员 wps会员 云空间容量自定义超级会员p…"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "account.wps.*"
+    - "vip.wps.cn"
+    - "vas.wps.cn"
+    - "s4.vip.wpscdn.cn"
+    - "s6.vip.wpscdn.cn"
+    - "drive.wps.cn"
+    - "wenk.ios.wpscdn.cn"
+    - "vipapi.wps.cn"
+  script:
+    - name: "XiaoMaoWps_r0"
+      match: 'https:\/\/vipapi\.wps\.cn\/payment_config\/v1\/client\/conf'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoWps_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/wps.js
+    interval: 86400

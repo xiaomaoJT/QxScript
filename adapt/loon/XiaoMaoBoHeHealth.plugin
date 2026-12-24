@@ -1,0 +1,10 @@
+#!name = XiaoMao 薄荷健康 VIP
+#!desc = XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author = XiaoMao
+#!homepage = https://xiaomao-qx.pages.dev
+
+[Script]
+http-response https:\/\/(api|healthy|one|league)\.boohee\.com script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/bhh.js, requires-body=true, timeout=10, tag=XiaoMaoBoHeHealth
+
+[Mitm]
+hostname = api.boohee.com, healthy.boohee.com, one.boohee.com, league.boohee.com

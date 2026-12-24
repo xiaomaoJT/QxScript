@@ -1,0 +1,13 @@
+name: "XiaoMao 🧑‍💻XiaoMao_上班进度"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+cron:
+  script:
+    - name: "XiaoMaoWorkProgress_c0"
+      cron: '0 0 10,12,15,18 * * *'
+      timeout: 300
+script-providers:
+  "XiaoMaoWorkProgress_c0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/wp.js
+    interval: 86400

@@ -1,0 +1,10 @@
+#!name=XiaoMao 阿里云盘svip+部分优化+去广告+彩蛋+自定义+解锁所有图标 解锁倍率…
+#!desc=XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author=XiaoMao
+#!homepage=https://xiaomao-qx.pages.dev
+
+[Script]
+XiaoMaoALiCloud = type=http-response,pattern=https:\/\/api\.alipan\.com\/adrive\/v1\/user\/getUserCapacityInfo,script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/alic.js,requires-body=true,timeout=10,max-size=-1
+
+[MITM]
+hostname = %INSERT% api.aliyundrive.com, member.aliyundrive.com, api.alipan.com, member.alipan.com, auth.alipan.com

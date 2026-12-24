@@ -1,0 +1,26 @@
+name: "XiaoMao 火火兔刷激励广告"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "api.cloud.alilo.com.cn"
+  script:
+    - name: "XiaoMaoHuoHuoTu_r0"
+      match: 'https:\/\/api\.cloud\.alilo\.com\.cn\/api\/v4\/user-activation\/check-sowing'
+      type: request
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+cron:
+  script:
+    - name: "XiaoMaoHuoHuoTu_c0"
+      cron: '0 0 9 * * *'
+      timeout: 300
+script-providers:
+  "XiaoMaoHuoHuoTu_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/hht.js
+    interval: 86400
+  "XiaoMaoHuoHuoTu_c0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/hht.js
+    interval: 86400

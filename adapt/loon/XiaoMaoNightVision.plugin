@@ -1,0 +1,10 @@
+#!name = XiaoMao night vision 年度长期会员Pro
+#!desc = XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author = XiaoMao
+#!homepage = https://xiaomao-qx.pages.dev
+
+[Script]
+http-response https:\/\/api\.apphud\.com\/v1\/subscriptions script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/nv.js, requires-body=true, timeout=10, tag=XiaoMaoNightVision
+
+[Mitm]
+hostname = api.apphud.com

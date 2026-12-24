@@ -1,0 +1,7 @@
+#!name=XiaoMao 🌅XiaoMao_每日新闻60s_图片版
+#!desc=XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author=XiaoMao
+#!homepage=https://xiaomao-qx.pages.dev
+
+[Script]
+XiaoMaoNewsPic_c = type=cron,cronexp="0 0 9 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoNewsPic.js,timeout=300

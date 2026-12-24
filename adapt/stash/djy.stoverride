@@ -1,0 +1,18 @@
+name: "XiaoMao 脚本功能：赣鄱党建云满级 脚本作者：XiaoMao 下载地址：https…"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "gz.71dj.com"
+  script:
+    - name: "djy_r0"
+      match: '^https:\/\/gz.71dj.com\/saas\/score\/api\/score\/user-score-level\/user\/info'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "djy_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/djy.js
+    interval: 86400

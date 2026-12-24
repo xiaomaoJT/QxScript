@@ -1,0 +1,27 @@
+name: "XiaoMao 言橘 解锁AD内容 增加图片链接捕获"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "*.wscreativity.com"
+  script:
+    - name: "XiaoMaoYanJu_r0"
+      match: 'http:\/\/.+.wscreativity\.com\/yanju\/.+\.(jpg|png)'
+      type: request
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+    - name: "XiaoMaoYanJu_r1"
+      match: 'https:\/\/yanju63resapi\.wscreativity\.com'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoYanJu_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/yanju.js
+    interval: 86400
+  "XiaoMaoYanJu_r1":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/yanju.js
+    interval: 86400

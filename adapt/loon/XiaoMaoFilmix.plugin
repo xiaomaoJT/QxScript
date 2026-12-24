@@ -1,0 +1,10 @@
+#!name = XiaoMao filmix vip
+#!desc = XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author = XiaoMao
+#!homepage = https://xiaomao-qx.pages.dev
+
+[Script]
+http-response https:\/\/appv2\.filmix\.com\.cn\/api\/v2\/users script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/fm.js, requires-body=true, timeout=10, tag=XiaoMaoFilmix
+
+[Mitm]
+hostname = appv2.filmix.com.cn

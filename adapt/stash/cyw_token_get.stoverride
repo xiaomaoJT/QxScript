@@ -1,0 +1,19 @@
+name: "XiaoMao 彩云天气个人token捕获"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "biz.caiyunapp.com"
+    - "biz.cyapi.cn"
+  script:
+    - name: "cyw_token_get_r0"
+      match: 'https?:\/\/biz\.(caiyunapp|cyapi)\.(com|cn)\/(membership_rights|v2\/user)'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "cyw_token_get_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/cyw_token_get.js
+    interval: 86400

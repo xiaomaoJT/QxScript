@@ -13,6 +13,46 @@
  * 4. 每年 12 月 1 日自动推送年度订阅汇总
  *
  */
+/* XiaoMao 跨端兼容层：仅在缺失 Quantumult X 原生接口时启用，QX 下完全跳过 */
+(function () {
+  var _xmIsQX = typeof $task !== 'undefined';
+  if (typeof $notify === 'undefined' && typeof $notification !== 'undefined') {
+    $notify = function (t, s, b, o) {
+      var u = (o && (o['open-url'] || o.url)) || '';
+      var m = (o && (o['media-url'] || o.mediaUrl)) || '';
+      if (typeof $loon !== 'undefined') {
+        var a = {}; if (u) a.openUrl = u; if (m) a.mediaUrl = m;
+        $notification.post(t || '', s || '', b || '', a);
+      } else {
+        var i = {}; if (u) i.url = u; if (m) i.mediaUrl = m;
+        $notification.post(t || '', s || '', b || '', i);
+      }
+    };
+  }
+  if (typeof $prefs === 'undefined' && typeof $persistentStore !== 'undefined') {
+    $prefs = {
+      valueForKey: function (k) { return $persistentStore.read(k); },
+      setValueForKey: function (v, k) { return $persistentStore.write(v == null ? null : String(v), k); },
+      removeValueForKey: function (k) { return $persistentStore.write(null, k); }
+    };
+  }
+  if (!_xmIsQX && typeof $task === 'undefined' && typeof $httpClient !== 'undefined') {
+    $task = { fetch: function (o) {
+      var opt = typeof o === 'string' ? { url: o } : o;
+      var m = (opt.method || 'GET').toLowerCase();
+      return new Promise(function (res, rej) {
+        $httpClient[m](opt, function (err, resp, data) {
+          if (err) return rej(err);
+          res({ body: data, status: resp && resp.status, headers: resp && resp.headers });
+        });
+      });
+    } };
+  }
+  if (!_xmIsQX && typeof $done === 'function') {
+    try { var _xmDone = $done; $done = function (v) { return _xmDone(typeof v === 'string' ? { body: v } : v); }; } catch (e) {}
+  }
+})();
+
 
 const SUBS = [
   // name 名称 / expire 到期日(YYYY-MM-DD) / warnDays 提前几天开始提醒 / price 年费(元) / note 备注

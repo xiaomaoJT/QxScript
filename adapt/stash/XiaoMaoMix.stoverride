@@ -1,0 +1,19 @@
+name: "XiaoMao Mix VIP年度会员+净化"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "mix-api.camera360.com"
+    - "cdn-bm.camera360.com"
+  script:
+    - name: "XiaoMaoMix_r0"
+      match: 'https:\/\/cdn-bm\.camera360\.com\/\/api\/mix-asset\/assets'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoMix_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/mix.js
+    interval: 86400

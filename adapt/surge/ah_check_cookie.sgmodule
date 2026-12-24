@@ -1,0 +1,10 @@
+#!name=XiaoMao 登录状态监听  多登录态 Cookie 抓取
+#!desc=XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author=XiaoMao
+#!homepage=https://xiaomao-qx.pages.dev
+
+[Script]
+ah_check_cookie = type=http-request,pattern=^https?:\/\/[^/]*apphunt\.app,script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/ah_check_cookie.js,requires-body=true,timeout=10,max-size=-1
+
+[MITM]
+hostname = %INSERT% apphunt.app

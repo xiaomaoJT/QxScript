@@ -1,0 +1,7 @@
+#!name=XiaoMao 免费码速报
+#!desc=XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author=XiaoMao
+#!homepage=https://xiaomao-qx.pages.dev
+
+[Script]
+free_codes_c = type=cron,cronexp="0 8 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/free_codes.js,timeout=300

@@ -1,0 +1,19 @@
+name: "XiaoMao 百度云盘svip + 去推广"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "pan.baidu.com"
+    - "sf3-fe-tos.pglstatp-toutiao.com"
+  script:
+    - name: "XiaoMaoBaiDuCloud_r0"
+      match: 'https:\/\/pan\.baidu\.com\/api\/singkil\/bindquery'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoBaiDuCloud_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/bdc.js
+    interval: 86400

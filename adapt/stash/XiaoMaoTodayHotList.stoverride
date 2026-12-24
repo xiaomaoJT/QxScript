@@ -1,0 +1,18 @@
+name: "XiaoMao 今日热榜vip自定义+广告移除+新增订阅摘要展示+新增追踪摘要展示+新增…"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "api2.tophub.app"
+  script:
+    - name: "XiaoMaoTodayHotList_r0"
+      match: 'https:\/\/api2\.tophub\.app\/explore'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoTodayHotList_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/th.js
+    interval: 86400

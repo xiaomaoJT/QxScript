@@ -7,6 +7,46 @@
  * 0 0 1 1 * https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/ah_catch.js, tag=兑换码抓取, img-url=https://apphunt.app/api/icons/6807537708?v=7f85689094b3, enabled=false
  * 说明：enabled=false 表示默认关闭，需到任务里手动开启/点运行；若要定时每天跑，把 cron 改成 0 8 * * * 并设 enabled=true
  */
+/* XiaoMao 跨端兼容层：仅在缺失 Quantumult X 原生接口时启用，QX 下完全跳过 */
+(function () {
+  var _xmIsQX = typeof $task !== 'undefined';
+  if (typeof $notify === 'undefined' && typeof $notification !== 'undefined') {
+    $notify = function (t, s, b, o) {
+      var u = (o && (o['open-url'] || o.url)) || '';
+      var m = (o && (o['media-url'] || o.mediaUrl)) || '';
+      if (typeof $loon !== 'undefined') {
+        var a = {}; if (u) a.openUrl = u; if (m) a.mediaUrl = m;
+        $notification.post(t || '', s || '', b || '', a);
+      } else {
+        var i = {}; if (u) i.url = u; if (m) i.mediaUrl = m;
+        $notification.post(t || '', s || '', b || '', i);
+      }
+    };
+  }
+  if (typeof $prefs === 'undefined' && typeof $persistentStore !== 'undefined') {
+    $prefs = {
+      valueForKey: function (k) { return $persistentStore.read(k); },
+      setValueForKey: function (v, k) { return $persistentStore.write(v == null ? null : String(v), k); },
+      removeValueForKey: function (k) { return $persistentStore.write(null, k); }
+    };
+  }
+  if (!_xmIsQX && typeof $task === 'undefined' && typeof $httpClient !== 'undefined') {
+    $task = { fetch: function (o) {
+      var opt = typeof o === 'string' ? { url: o } : o;
+      var m = (opt.method || 'GET').toLowerCase();
+      return new Promise(function (res, rej) {
+        $httpClient[m](opt, function (err, resp, data) {
+          if (err) return rej(err);
+          res({ body: data, status: resp && resp.status, headers: resp && resp.headers });
+        });
+      });
+    } };
+  }
+  if (!_xmIsQX && typeof $done === 'function') {
+    try { var _xmDone = $done; $done = function (v) { return _xmDone(typeof v === 'string' ? { body: v } : v); }; } catch (e) {}
+  }
+})();
+
 
 // ===== 轻量混淆解码：4 位十六进制一组，异或 90 还原 =====
 function dec(h) {

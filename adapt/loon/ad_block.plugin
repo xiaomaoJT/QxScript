@@ -1,0 +1,7 @@
+#!name = XiaoMao ad_block
+#!desc = XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author = XiaoMao
+#!homepage = https://xiaomao-qx.pages.dev
+
+[Script]
+http-response * ^https?:// script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/ad_block.js, requires-body=true, timeout=10, tag=ad_block

@@ -1,0 +1,10 @@
+#!name = XiaoMao BH Pro 解锁调研Go数据解锁会员
+#!desc = XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author = XiaoMao
+#!homepage = https://xiaomao-qx.pages.dev
+
+[Script]
+http-response https:\/\/litebhapi\.belugabh\.com\/market_survey_report\/periphery script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/bh.js, requires-body=true, timeout=10, tag=XiaoMaoBHPro
+
+[Mitm]
+hostname = litebhapi.belugabh.com

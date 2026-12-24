@@ -1,0 +1,18 @@
+name: "XiaoMao CryptoPro 终身订阅"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "api.cryptopro.app"
+  script:
+    - name: "XiaoMaoCryptoPro_r0"
+      match: 'https:\/\/api\.cryptopro\.app\/verify\.php'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoCryptoPro_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/abcp.js
+    interval: 86400

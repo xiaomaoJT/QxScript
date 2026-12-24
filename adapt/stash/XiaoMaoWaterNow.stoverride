@@ -1,0 +1,18 @@
+name: "XiaoMao WaterNow lifetime"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "api.qonversion.io"
+  script:
+    - name: "XiaoMaoWaterNow_r0"
+      match: 'https:\/\/api\.qonversion\.io\/v1\/user\/purchase'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "XiaoMaoWaterNow_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/wan.js
+    interval: 86400

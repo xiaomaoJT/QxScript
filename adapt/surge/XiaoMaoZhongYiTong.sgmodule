@@ -1,0 +1,10 @@
+#!name=XiaoMao 中医通 题库解锁 、 课程解锁 、 会员共享 # 小版本更新请查看更新日…
+#!desc=XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author=XiaoMao
+#!homepage=https://xiaomao-qx.pages.dev
+
+[Script]
+XiaoMaoZhongYiTong = type=http-response,pattern=https:\/\/www\.gsstargroup\.com\/riddles,script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/zyt.js,requires-body=true,timeout=10,max-size=-1
+
+[MITM]
+hostname = %INSERT% www.gsstargroup.com

@@ -1,0 +1,7 @@
+#!name = XiaoMao 🔥XiaoMao_实时热榜
+#!desc = XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author = XiaoMao
+#!homepage = https://xiaomao-qx.pages.dev
+
+[Script]
+cron 0 8,9,10,11,12,13,14,15,16,17,18,19,20,21,22 * * * script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/hot.js, timeout=300, tag=XiaoMaoHot_c0
