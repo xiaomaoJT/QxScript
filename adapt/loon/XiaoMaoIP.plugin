@@ -1,0 +1,10 @@
+#!name=XiaoMao 服务器 GEO 信息显示
+#!desc=XiaoMao脚本库 · 由 Quantumult X 脚本转换适配（拦截 ip-api.com/json/ 输出出口 IP 信息），可能存在适配问题
+#!author=XiaoMao
+#!homepage=https://xiaomao-qx.pages.dev
+
+[Script]
+http-response ^https?:\/\/ip-api\.com\/json\/? script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/adapt/shared/XiaoMaoIP_compat.js, requires-body=true, timeout=10, tag=XiaoMaoIP
+
+[Mitm]
+hostname = ip-api.com

@@ -1,0 +1,10 @@
+#!name=XiaoMao 有道翻译接口
+#!desc=XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题
+#!author=XiaoMao
+#!homepage=https://xiaomao-qx.pages.dev
+
+[Script]
+youdao = type=http-response,pattern=https:\/\/api-overmind\.youdao\.com\/openapi\/get\/luna\/dict\/dict-common-config\/prod\/(translateMainPageBanner|translateMainPagePopup),script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/youdao.js,requires-body=true,timeout=10,max-size=-1
+
+[MITM]
+hostname = %INSERT% api-overmind.youdao.com

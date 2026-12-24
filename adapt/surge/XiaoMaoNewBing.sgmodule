@@ -1,0 +1,13 @@
+#!name=XiaoMao NewBing 模拟内核
+#!desc=XiaoMao脚本库 · 由 Quantumult X 脚本转换适配（302 跳转 + Edge 内核模拟），可能存在适配问题
+#!author=XiaoMao
+#!homepage=https://xiaomao-qx.pages.dev
+
+[URL Rewrite]
+^https?:\/\/cn\.bing\.com https://bing.com 302
+
+[Script]
+XiaoMaoNewBing_ua = type=http-request,pattern=^https?:\/\/www\.bing\.com\/(search|new),script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/adapt/shared/XiaoMaoNewBing_ua.js,requires-body=false,timeout=10
+
+[MITM]
+hostname = %INSERT% www.bing.com, cn.bing.com
