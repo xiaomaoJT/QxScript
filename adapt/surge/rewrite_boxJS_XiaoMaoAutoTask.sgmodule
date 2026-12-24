@@ -1,0 +1,74 @@
+#!name=XiaoMao 自动任务合集
+#!desc=XiaoMao脚本库 · 由 Quantumult X 自动任务订阅转换适配，与单条定时模块二选一，勿重复导入
+#!author=XiaoMao
+#!homepage=https://xiaomao-qx.pages.dev
+
+[Script]
+# 🎮XiaoMao_Amemei游戏列表
+rewrite_boxJS_XiaoMaoAutoTask_c0 = type=cron,cronexp="0 0 1 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoAmemeiGame.js,timeout=300
+# XiaoMao_Apple验证通道
+rewrite_boxJS_XiaoMaoAutoTask_c1 = type=cron,cronexp="0 0 2 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoAppleUpdateVerification.js,timeout=300
+# 🏝XiaoMao_每日一言(中英文)
+rewrite_boxJS_XiaoMaoAutoTask_c2 = type=cron,cronexp="0 0 10 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoGrowEnglishToday.js,timeout=300
+# 🇫🇷XiaoMao_巴黎奥运会
+rewrite_boxJS_XiaoMaoAutoTask_c3 = type=cron,cronexp="0 0 10 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoParisOlympicGames.js,timeout=300
+# 🖼️多元图片推送
+rewrite_boxJS_XiaoMaoAutoTask_c4 = type=cron,cronexp="0 0 0/4 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoPicView.js,timeout=300
+# XiaoMao_Beta更新
+rewrite_boxJS_XiaoMaoAutoTask_c5 = type=cron,cronexp="0 0 1 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoAppleDeveloper.js,timeout=300
+# 🔞XiaoMao_大师文学
+rewrite_boxJS_XiaoMaoAutoTask_c6 = type=cron,cronexp="0 0 22 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoImprisonNovel.js,timeout=300
+# 🚇XiaoMao_上海地铁实时信息查询
+rewrite_boxJS_XiaoMaoAutoTask_c7 = type=cron,cronexp="0 0 9 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoShangHaiMetro.js,timeout=300
+# 🐰XiaoMao_火火兔刷激励
+rewrite_boxJS_XiaoMaoAutoTask_c8 = type=cron,cronexp="0 0 9 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/hht.js,timeout=300
+# 🚇XiaoMao_广州地铁实时信息查询
+rewrite_boxJS_XiaoMaoAutoTask_c9 = type=cron,cronexp="0 0 9 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoGuangZhouMetro.js,timeout=300
+# 📜XiaoMao_每日语录
+rewrite_boxJS_XiaoMaoAutoTask_c10 = type=cron,cronexp="0 0 9 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoYuLu.js,timeout=300
+# 🧑‍💻XiaoMao_上班进度
+rewrite_boxJS_XiaoMaoAutoTask_c11 = type=cron,cronexp="0 0 10,12,15,18 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/wp.js,timeout=300
+# 🎁XiaoMao_和包银联红包查询
+rewrite_boxJS_XiaoMaoAutoTask_c12 = type=cron,cronexp="0 0 0/4 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoHeBao.js,timeout=300
+# 🕹XiaoMao_喜加一
+rewrite_boxJS_XiaoMaoAutoTask_c13 = type=cron,cronexp="0 0 11 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoXiJiaYi.js,timeout=300
+# 🏝XiaoMao_每日一言
+rewrite_boxJS_XiaoMaoAutoTask_c14 = type=cron,cronexp="0 0 10 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoGrowToday.js,timeout=300
+# 💰XiaoMao_今日金价
+rewrite_boxJS_XiaoMaoAutoTask_c15 = type=cron,cronexp="0 0 10 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoGold.js,timeout=300
+# 🎴XiaoMao_体彩查询
+rewrite_boxJS_XiaoMaoAutoTask_c16 = type=cron,cronexp="0 0 21 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoSportsLottery.js,timeout=300
+# 🎟XiaoMao_福彩查询
+rewrite_boxJS_XiaoMaoAutoTask_c17 = type=cron,cronexp="0 0 21 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoWelfareLottery.js,timeout=300
+# ☢️XiaoMao_全国辐射监测
+rewrite_boxJS_XiaoMaoAutoTask_c18 = type=cron,cronexp="0 10 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoRadiation.js,timeout=300
+# 🐣XiaoMao_小小签到_自动获取金币
+rewrite_boxJS_XiaoMaoAutoTask_c19 = type=cron,cronexp="0 0 10 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/ss.js,timeout=300
+# 🌀XiaoMao_台风监测
+rewrite_boxJS_XiaoMaoAutoTask_c20 = type=cron,cronexp="0 0 9 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoTyhoon.js,timeout=300
+# 🐑实时线报
+rewrite_boxJS_XiaoMaoAutoTask_c21 = type=cron,cronexp="0 0/20 0,1,2,3,7,8,9,10,11,12,13,14,15,17,18,19,20,21,23 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoYangMao.js,timeout=300
+# 🎬豆瓣电影
+rewrite_boxJS_XiaoMaoAutoTask_c22 = type=cron,cronexp="0 0 12 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoMovie.js,timeout=300
+# 🌌星座运势
+rewrite_boxJS_XiaoMaoAutoTask_c23 = type=cron,cronexp="0 0 9 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/hs.js,timeout=300
+# 💼职场人日历_图片版
+rewrite_boxJS_XiaoMaoAutoTask_c24 = type=cron,cronexp="0 0 10 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoDaGong.js,timeout=300
+# 🐠摸鱼人日历_图片版
+rewrite_boxJS_XiaoMaoAutoTask_c25 = type=cron,cronexp="0 0 10 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoMoYu.js,timeout=300
+# 📰每日新闻60s_图片版
+rewrite_boxJS_XiaoMaoAutoTask_c26 = type=cron,cronexp="0 0 9 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoNewsPic.js,timeout=300
+# 🔥实时热榜
+rewrite_boxJS_XiaoMaoAutoTask_c27 = type=cron,cronexp="0 0 8,9,10,11,12,13,14,15,16,17,18,19,20,21,22 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/hot.js,timeout=300
+# ⛽️每日油价
+rewrite_boxJS_XiaoMaoAutoTask_c28 = type=cron,cronexp="0 0 8 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/yj.js,timeout=300
+# 📰每日新闻60s
+rewrite_boxJS_XiaoMaoAutoTask_c29 = type=cron,cronexp="0 0 10 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoNews.js,timeout=300
+# 🚗XiaoMao学习车
+rewrite_boxJS_XiaoMaoAutoTask_c30 = type=cron,cronexp="0 0 0,1,2,20,21,22,23 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoSCV.js,timeout=300
+# 💢年度节日自动推送
+rewrite_boxJS_XiaoMaoAutoTask_c31 = type=cron,cronexp="0 0 8 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoHoliday.js,timeout=300
+# 💢Bing图自动推送
+rewrite_boxJS_XiaoMaoAutoTask_c32 = type=cron,cronexp="0 0 8 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoBingPic.js,timeout=300
+# 💢靓图自动推送
+rewrite_boxJS_XiaoMaoAutoTask_c33 = type=cron,cronexp="0 0 0/4 * * *",script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoPic.js,timeout=300

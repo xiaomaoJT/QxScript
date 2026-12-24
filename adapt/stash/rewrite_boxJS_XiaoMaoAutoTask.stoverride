@@ -1,0 +1,143 @@
+name: "XiaoMao 自动任务合集"
+desc: "XiaoMao脚本库 · 由 Quantumult X 自动任务订阅转换适配，与单条定时模块二选一，勿重复导入"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+cron:
+  script:
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c0 · 🎮XiaoMao_Amemei游戏列表"
+      cron: '0 0 1 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c1 · XiaoMao_Apple验证通道"
+      cron: '0 0 2 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c2 · 🏝XiaoMao_每日一言(中英文)"
+      cron: '0 0 10 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c3 · 🇫🇷XiaoMao_巴黎奥运会"
+      cron: '0 0 10 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c4 · 🖼️多元图片推送"
+      cron: '0 0 0/4 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c5 · XiaoMao_Beta更新"
+      cron: '0 0 1 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c6 · 🔞XiaoMao_大师文学"
+      cron: '0 0 22 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c7 · 🚇XiaoMao_上海地铁实时信息查询"
+      cron: '0 0 9 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c8 · 🐰XiaoMao_火火兔刷激励"
+      cron: '0 0 9 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c9 · 🚇XiaoMao_广州地铁实时信息查询"
+      cron: '0 0 9 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c10 · 📜XiaoMao_每日语录"
+      cron: '0 0 9 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c11 · 🧑‍💻XiaoMao_上班进度"
+      cron: '0 0 10,12,15,18 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c12 · 🎁XiaoMao_和包银联红包查询"
+      cron: '0 0 0/4 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c13 · 🕹XiaoMao_喜加一"
+      cron: '0 0 11 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c14 · 🏝XiaoMao_每日一言"
+      cron: '0 0 10 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c15 · 💰XiaoMao_今日金价"
+      cron: '0 0 10 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c16 · 🎴XiaoMao_体彩查询"
+      cron: '0 0 21 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c17 · 🎟XiaoMao_福彩查询"
+      cron: '0 0 21 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c18 · ☢️XiaoMao_全国辐射监测"
+      cron: '0 10 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c19 · 🐣XiaoMao_小小签到_自动获取金币"
+      cron: '0 0 10 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c20 · 🌀XiaoMao_台风监测"
+      cron: '0 0 9 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c21 · 🐑实时线报"
+      cron: '0 0/20 0,1,2,3,7,8,9,10,11,12,13,14,15,17,18,19,20,21,23 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c22 · 🎬豆瓣电影"
+      cron: '0 0 12 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c23 · 🌌星座运势"
+      cron: '0 0 9 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c24 · 💼职场人日历_图片版"
+      cron: '0 0 10 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c25 · 🐠摸鱼人日历_图片版"
+      cron: '0 0 10 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c26 · 📰每日新闻60s_图片版"
+      cron: '0 0 9 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c27 · 🔥实时热榜"
+      cron: '0 0 8,9,10,11,12,13,14,15,16,17,18,19,20,21,22 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c28 · ⛽️每日油价"
+      cron: '0 0 8 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c29 · 📰每日新闻60s"
+      cron: '0 0 10 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c30 · 🚗XiaoMao学习车"
+      cron: '0 0 0,1,2,20,21,22,23 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c31 · 💢年度节日自动推送"
+      cron: '0 0 8 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c32 · 💢Bing图自动推送"
+      cron: '0 0 8 * * *'
+      timeout: 300
+    - name: "rewrite_boxJS_XiaoMaoAutoTask_c33 · 💢靓图自动推送"
+      cron: '0 0 0/4 * * *'
+      timeout: 300
+script-providers:
+  rewrite_boxJS_XiaoMaoAutoTask_c0: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoAmemeiGame.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c1: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoAppleUpdateVerification.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c2: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoGrowEnglishToday.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c3: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoParisOlympicGames.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c4: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoPicView.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c5: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoAppleDeveloper.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c6: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoImprisonNovel.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c7: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoShangHaiMetro.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c8: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/hht.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c9: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoGuangZhouMetro.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c10: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoYuLu.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c11: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/wp.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c12: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoHeBao.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c13: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoXiJiaYi.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c14: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoGrowToday.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c15: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoGold.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c16: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoSportsLottery.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c17: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoWelfareLottery.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c18: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoRadiation.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c19: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/ss.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c20: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoTyhoon.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c21: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoYangMao.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c22: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoMovie.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c23: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/hs.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c24: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoDaGong.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c25: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoMoYu.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c26: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoNewsPic.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c27: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/hot.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c28: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/yj.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c29: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoNews.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c30: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoSCV.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c31: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoHoliday.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c32: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoBingPic.js"
+  rewrite_boxJS_XiaoMaoAutoTask_c33: "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoPic.js"
