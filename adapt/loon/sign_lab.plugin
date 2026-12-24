@@ -4,4 +4,4 @@
 #!homepage = https://xiaomao-qx.pages.dev
 
 [Script]
-http-request * ^https?:// script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/sign_lab.js, requires-body=true, timeout=10, tag=sign_lab
+http-request ^https?:// script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/sign_lab.js, requires-body=true, timeout=10, tag=sign_lab

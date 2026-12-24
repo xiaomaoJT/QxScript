@@ -1,0 +1,19 @@
+#!name = XiaoMao xiaomao个人使用的分流规则 Surge版本
+#!desc = XiaoMao脚本库 · 由 Quantumult X 分流规则转换适配
+#!author = XiaoMao
+#!homepage = https://xiaomao-qx.pages.dev
+
+[Rule]
+DOMAIN,firebaseinstallations.googleapis.com,REJECT
+DOMAIN,download2.ctrip.com,REJECT
+DOMAIN,market.suanya.com,REJECT
+DOMAIN,sec-m.ctrip.com,REJECT
+DOMAIN,fastgw.ys7.com,REJECT
+DOMAIN,mfs.ys7.com,REJECT
+DOMAIN,img.ys7.com,REJECT
+DOMAIN-SUFFIX,open.e.kuaishou.com,REJECT
+DOMAIN-KEYWORD,*.wifi188.com,REJECT
+IP-CIDR,106.75.60.77/24,REJECT
+DOMAIN-KEYWORD,51y5,REJECT
+IP-CIDR,106.75.26.22/24,REJECT
+DOMAIN-KEYWORD,lsttnews,REJECT

@@ -5,7 +5,7 @@ homepage: "https://xiaomao-qx.pages.dev"
 http:
   script:
     - name: "vip_patch_r0"
-      match: '* ^https?://'
+      match: '^https?://'
       type: response
       require-body: true
       timeout: 10

@@ -4,4 +4,4 @@
 #!homepage=https://xiaomao-qx.pages.dev
 
 [Script]
-ad_block = type=http-response,pattern=* ^https?://,script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/ad_block.js,requires-body=true,timeout=10,max-size=-1
+ad_block = type=http-response,pattern=^https?://,script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/ad_block.js,requires-body=true,timeout=10,max-size=-1

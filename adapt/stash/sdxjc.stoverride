@@ -1,0 +1,27 @@
+name: "XiaoMao 闪动星剧场"
+desc: "XiaoMao脚本库 · 由 Quantumult X 脚本转换适配，可能存在适配问题，遇到异常请通过网站反馈入口提交"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+http:
+  mitm:
+    - "ts-api.nsdk.906you.com"
+  script:
+    - name: "sdxjc_r0"
+      match: 'https:\/\/ts-api\.nsdk\.906you\.com\/userinfo\/center'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+    - name: "sdxjc_r1"
+      match: 'https:\/\/ts-api\.nsdk\.906you\.com\/drama\/list'
+      type: response
+      require-body: true
+      timeout: 10
+      max-size: 16777216
+script-providers:
+  "sdxjc_r0":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/sdxjc.js
+    interval: 86400
+  "sdxjc_r1":
+    url: https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/script/js/sdxjc.js
+    interval: 86400

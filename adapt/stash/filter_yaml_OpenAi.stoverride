@@ -1,0 +1,16 @@
+name: "XiaoMao OpenAi.yaml"
+desc: "XiaoMao脚本库 · 由 Quantumult X 分流规则转换适配；未指定策略，默认使用 PROXY，请按实际策略组名调整"
+author: "XiaoMao"
+homepage: "https://xiaomao-qx.pages.dev"
+rules:
+  - 'DOMAIN,cdn.auth0.com,PROXY'
+  - 'DOMAIN,openaiapi-site.azureedge.net,PROXY'
+  - 'DOMAIN-SUFFIX,ai.com,PROXY'
+  - 'DOMAIN-SUFFIX,openai.com,PROXY'
+  - 'DOMAIN-SUFFIX,vimeo.com,PROXY'
+  - 'DOMAIN-SUFFIX,vimeocdn.com,PROXY'
+  - 'DOMAIN-SUFFIX,hcaptcha.com,PROXY'
+  - 'DOMAIN-SUFFIX,akamaized.com,PROXY'
+  - 'DOMAIN-SUFFIX,identrust.com,PROXY'
+  - 'DOMAIN-SUFFIX,oaistatic.com,PROXY'
+  - 'DOMAIN-SUFFIX,oaiusercontent.com,PROXY'
